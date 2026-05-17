@@ -6,9 +6,9 @@ import (
 )
 
 func main() {
-	fmt.Println("Привітики!")
+	fmt.Println("Привіт!")
 
-	fmt.Println("Чудового дня!")
+	fmt.Println("Вдалого дня!")
 
 	time.Sleep(5 * time.Second)
 }
